@@ -1,5 +1,5 @@
 # PHP_RUSH00
 
-1. db
+[[Link Text|db]]1. db
 2. pages
 
