@@ -23,6 +23,7 @@ ARTICLE
 * int price;
 * int category;
 * int quantity;
+* **str image**
 }
 
 CATEGORY
