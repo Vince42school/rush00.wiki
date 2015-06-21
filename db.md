@@ -24,6 +24,7 @@ ARTICLE
 * int category;
 * int quantity;
 * **str image**
+* **str descr**
 }
 
 CATEGORY
